@@ -38,7 +38,7 @@ Each tool has its own dark, analyst-first interface, built to make dense securit
 | | |
 |---|---|
 | 🎬 **Full walkthrough (3:00)** | `(https://lnkd.in/p/gyX-2dTH)` |
-| ⚡ **30-second overview** | `[ADD LINK]` |
+
 
 <!-- Optional: drop a GIF here -->
 <!-- ![Pantheon overview](docs/media/pantheon-overview.gif) -->
