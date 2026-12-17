@@ -226,9 +226,8 @@ Security · AI Design · Front-End Development · AI DevOps
 
 Open to **SOC, security analyst, audit and AI/front-end** roles.
 
-- LinkedIn: `[ADD LINK]`
-- Email: `[ADD EMAIL]`
-
+- LinkedIn: `(https://www.linkedin.com/in/mrmillage/)`
+- Email: 
 ---
 
 ## License
